@@ -74,6 +74,7 @@ def task3_1():
         ax.set_ylabel("Number of stops")
     
         # Label section of bars with rough percentage if exceeding a % threshold
+        threshold = 7
         for i in range(tab.shape[0]):
             cum = 0.0
             for j in range(tab.shape[1]):
