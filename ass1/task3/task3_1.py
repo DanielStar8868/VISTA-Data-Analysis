@@ -1,4 +1,17 @@
-# Version 2
+# Declaration of AI use
+# I acknowledge the use of ChatGPT (https://chat.openai.com/) in preparing this code.
+#
+# Prompts:
+# - “generate Python code to categorise wasted time and number of stops 
+#    in a dataset using pandas.”
+# - “Show me how to plot a series of 100% stacked horizontal bar chart with matplotlib 
+#    grouped by travel mode and number of stops.”
+# - “Explain how to normalise groupby counts row by row in pandas.”
+#
+# Use:
+# I used the output to identify relevant pandas and matplotlib functions
+# and refine plotting logic and aesthetics. I've modified the output for the
+# analysed dataset and reviewed code to ensure correctness.
 
 import pandas as pd
 import matplotlib.pyplot as plt  
