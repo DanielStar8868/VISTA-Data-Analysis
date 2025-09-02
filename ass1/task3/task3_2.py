@@ -68,7 +68,7 @@ def task3_2():
 
     # Save graph as figure
     fig = ax.get_figure()
-    fig.suptitle("Wasted time by Travel Distance Categories")
+    fig.suptitle("Distribution of Wasted Time in Journey to Work by Travel Distance Categories")
     fig.tight_layout()
     fig.savefig("task3_2.png", dpi=300, bbox_inches="tight")
 
