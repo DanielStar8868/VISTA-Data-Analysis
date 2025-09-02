@@ -1,3 +1,13 @@
+# Declaration of AI use
+# I acknowledge the use of ChatGPT (https://chat.openai.com/) in preparing this code.
+#
+# Prompts:
+# - "Options to export JSON from multivalued pandas DataFrame in a clear and reusable format?"
+#
+# Use:
+# I used ChatGPT for guidance on JSON export formatting and minor plotting improvements.
+# I modified the output to fit the analysed dataset.
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
