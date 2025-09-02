@@ -100,7 +100,7 @@ def task3_1():
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, title="Wasted Minutes", ncol=5, loc="upper center", bbox_to_anchor=(0.5, 0))
     
-    fig.suptitle("Wasted time by Mode of Transport and Number of Stops", y=1)
+    fig.suptitle("Distribution of Wasted Time in Journey to Work by Main Mode of Transport and Number of Stops", y=1)
     fig.tight_layout()
     plt.savefig("v1_task3_1.png", dpi=500, bbox_inches="tight")
     return
