@@ -1,10 +1,10 @@
-# Version 1
+# Version 2
 
 import pandas as pd
 import matplotlib.pyplot as plt  
 
 def task3_1():
-    df = pd.read_csv("journey_to_work_vista_2023_2024.csv")
+    df = pd.read_csv("/course/journey_to_work.csv")
     
     # Grab columns needed for analysis
     columns_needed = ["main_journey_mode",
@@ -73,19 +73,18 @@ def task3_1():
         ax.set_xlabel("Cumulative percentage")
         ax.set_ylabel("Number of stops")
     
-        # Label section of bars with rough percentage if exceeding a 7% threshold
-        threshold = 7
-        for y, (_, row) in enumerate(tab.iterrows()):
+        # Label section of bars with rough percentage if exceeding a % threshold
+        for i in range(tab.shape[0]):
             cum = 0.0
-            for cat in tab.columns:           
-                val = float(row[cat])        
+            for j in range(tab.shape[1]):
+                val = tab.iat[i, j]
                 if val >= threshold:
-                    ax.text(cum + val/2, y, f"{val:.0f}%", va="center", ha="center", fontsize=8, color="#101820")
+                    ax.text(cum + val/2, i, f"{val:.0f}%", va="center", ha="center", fontsize=8.5, color="#101820")
                 cum += val
     
-    # Create shared legend with title
+    # Get handles and labels from one subplot and create overall legend
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, title="Wasted Minutes", ncol=5, bbox_to_anchor=(0.5, 0))
+    fig.legend(handles, labels, title="Wasted Minutes", ncol=5, loc="upper center", bbox_to_anchor=(0.5, 0))
     
     fig.suptitle("Wasted time by Mode of Transport and Number of Stops", y=1)
     fig.tight_layout()
