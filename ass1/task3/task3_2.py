@@ -38,7 +38,7 @@ def task3_2():
     out = pd.concat({'freq': df, 'percent': df_percent.round(2)}, axis=1)
 
     # Saves multivalued-columned DataFrame in record format for easy re-loading
-    out.to_json("task3_2.json", orient="records")
+    out.to_json("task3_2.json", orient="index")
 
 
     ### PLOT visualization of Wasted time by Travel Distance Categories ###
