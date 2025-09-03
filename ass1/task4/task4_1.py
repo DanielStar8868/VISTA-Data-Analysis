@@ -162,7 +162,7 @@ def task4_1():
     jtw_pct.to_csv('jtw_task4_1.csv')
     plot_100_stacked(
         jtw_pct,
-        title='Journey to Work - Weekday travel time distribution',
+        title='Journey to Work - Weekday Travel Time Distribution',
         filename='task4_1_JTW.png'
     )
 
@@ -172,6 +172,6 @@ def task4_1():
     jte_pct.to_csv('jte_task4_1.csv')
     plot_100_stacked(
         jte_pct,
-        title='Journey to Education - Weekday travel time distribution',
+        title='Journey to Education - Weekday Travel Time Distribution',
         filename='task4_1_JTE.png'
     )
