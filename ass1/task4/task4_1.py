@@ -2,7 +2,7 @@
 File: task4_1.py
 Author: Garv Shah
 Date: 3rd of September 2025
-Description: Task 4 Part a for COMP20008 Project 1
+Description: Task 4 Part 1 for COMP20008 Project 1
 
 Declaration of AI Use:
 I acknowledge the use of ChatGPT (https://chatgpt.com/) in the creation of this code.
@@ -13,6 +13,7 @@ Prompts:
  - "How can I create 100% stacked bar charts using Seaborn, grouped by home suburb region (inner,
    middle, outer, and other)?"
  - "How can I add percentage labels to my 100% stacked bar charts inside the bars themselves?"
+ - "ax.annotate set horizontal text wrap length"
 
 Usage:
 I used the code output to help identify the relevant Pandas and Seaborn functions and explore
@@ -30,8 +31,9 @@ import colorsys
 
 sns.set_theme(style="whitegrid", context="talk")
 
-# Category and region orders
+# Category orders and bins
 TT_LABELS = ['0-15', '15-30', '30-60', '60+']
+TT_BINS = [-np.inf, 15, 30, 60, np.inf]
 REGION_ORDER = ['Inner', 'Middle', 'Outer', 'Other']
 
 
@@ -72,8 +74,7 @@ def prepare_pct_table(csv_path):
     # print(wk[(wk['home_region'] == 'Other') & (wk['homeregion_ASGS'] != 'Shepparton SA4')])
 
     # Bin travel times
-    bins = [-np.inf, 15, 30, 60, np.inf]
-    wk['tt_bin'] = pd.cut(wk['journey_travel_time'], bins=bins, labels=TT_LABELS)
+    wk['tt_bin'] = pd.cut(wk['journey_travel_time'], bins=TT_BINS, labels=TT_LABELS)
 
     # Aggregate counts by region and bin
     counts = (
@@ -125,14 +126,15 @@ def plot_100_stacked(pct_df, title, filename):
 
 
     ax.set_ylim(0, 100)
-    ax.set_ylabel('Share of weekday journeys (%)', labelpad=15)
-    ax.set_xlabel('Home suburb region', labelpad=15)
+    ax.set_ylabel('Share of Weekday Journeys (%)', labelpad=15)
+    ax.set_xlabel('Home Suburb Region', labelpad=15)
     ax.set_title(title, pad=20)
     ax.tick_params(axis='x', labelrotation=0)
     ax.legend(title='Travel time (min)', bbox_to_anchor=(1.02, 1), loc='upper left')
-    ax.annotate(fill("Note that percentage labels less than 4% have been omitted for readability.", width=20),
-                xy=(1.02,1), xycoords="axes fraction", xytext=(5,-145), textcoords="offset points",
-                ha="left", va="top", wrap=True, fontsize=16)
+    annotation = 'Note that percentage labels less than 4% have been omitted for readability.'
+    ax.annotate(fill(annotation, width=20), xy=(1.02,1), xycoords="axes fraction",
+                xytext=(5,-145), textcoords="offset points", ha="left", va="top", wrap=True,
+                fontsize=16)
     plt.tight_layout()
     plt.savefig(filename, dpi=800)
     plt.close()
@@ -148,7 +150,7 @@ def task4_1():
 
     jtw_pct = prepare_pct_table('journey_to_work_vista_2023_2024.csv')
     # jtw_pct = prepare_pct_table('/course/journey_to_work.csv')
-    jtw_pct.to_csv('jtw_pct.csv')
+    jtw_pct.to_csv('jtw_task4_1.csv')
     plot_100_stacked(
         jtw_pct,
         title='Journey to Work - Weekday travel time distribution',
@@ -157,7 +159,7 @@ def task4_1():
 
     jte_pct = prepare_pct_table('journey_to_education_vista_2023_2024.csv')
     # jte_pct = prepare_pct_table('/course/journey_to_education.csv')
-    jte_pct.to_csv('jte_pct.csv')
+    jte_pct.to_csv('jte_task4_1.csv')
     plot_100_stacked(
         jte_pct,
         title='Journey to Education - Weekday travel time distribution',
