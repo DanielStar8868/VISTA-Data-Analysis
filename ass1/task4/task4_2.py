@@ -26,56 +26,58 @@ sns.set_theme(style="whitegrid", context="talk")
 # Category orders and bins
 TT_LABELS = ['< 4 am', '4-5 am', '5-7 am', '7-9 am', '> 9 am']
 TT_BINS = [-np.inf, 240, 300, 420, 540, np.inf]  # minutes since midnight
+
 JTW = 'Journey to Work'
 JTE = 'Journey to Education'
 DATASET_LABELS = [JTW, JTE]
 
-
 def prepare_pct_table(csv_path, dataset_label):
-    """Loads CSV, bins travel times, and computes shares of total."""
+    """
+    Loads CSV, bins travel times, and computes population weighted shares
+    using `journey_weight`.
+    """
     df = pd.read_csv(csv_path)
 
     # Normalise dayType and create time bins
     df['dayType'] = df['dayType'].astype(str).str.strip().str.title()
     df['start_time'] = pd.to_numeric(df['start_time'])
+    df['journey_weight'] = pd.to_numeric(df['journey_weight'])
     df['tt_bin'] = pd.cut(df['start_time'], bins=TT_BINS, labels=TT_LABELS, right=False)
 
-    # Agrregate counts by day type and bin
-    counts = (
-        df.groupby(['dayType', 'tt_bin'], observed=True)
-          .size()
+    # Weighted sums by day type and bin
+    weighted = (
+        df.groupby(['dayType', 'tt_bin'], observed=True)['journey_weight']
+          .sum()
           .unstack()
           .reindex(columns=TT_LABELS)
           .fillna(0)
     )
 
-    # Convert to percentages to help show distribution
-    pct = counts.div(counts.sum(axis=1), axis=0) * 100
-    
+    # Convert to percentages within each day type
+    pct = weighted.div(weighted.sum(axis=1), axis=0) * 100
+
     # Unpivot table back to long format from wide format for seaborn
     out = (
         pct.reset_index()
            .melt(id_vars='dayType', var_name='tt_bin', value_name='pct')
     )
     out['dataset'] = dataset_label
-    
     return out
-
 
 def task4_2():
     """
     Reads Journey to Work and Journey to Education datasets, categorises
-    both weekday and weekend journey start times, and generates grouped 
-    bar charts by day type.
+    journey start times (weekday vs weekend), and generates grouped bar charts
+    using population weighted percentages.
     """
-
     jtw_pct = prepare_pct_table('journey_to_work_vista_2023_2024.csv', JTW)
     # jtw_pct = prepare_pct_table('/course/journey_to_work.csv', JTW)
     jtw_pct.to_csv('jtw_task4_2.csv')
+
     jte_pct = prepare_pct_table('journey_to_education_vista_2023_2024.csv', JTE)
     # jte_pct = prepare_pct_table('/course/journey_to_education.csv', JTE)
     jte_pct.to_csv('jte_task4_2.csv')
-    
+
     plot_df = pd.concat([jtw_pct, jte_pct], ignore_index=True)
 
     g = sns.catplot(
@@ -98,7 +100,7 @@ def task4_2():
     g.set_titles('{col_name}')
     g.figure.suptitle('Journey Start Time Distributions')
 
-    # Single legend at bottoZ
+    # Single legend at bottom
     sns.move_legend(
         g,
         "lower center",
@@ -127,10 +129,10 @@ def task4_2():
     jte_ax.yaxis.set_label_position('right')
     jte_ax.tick_params(axis='y', labelleft=False, labelright=True)
 
-    # if the height of a bar is not 0, adds a percentage label
+    # Add percentage labels to non-zero bars
     for ax in (jtw_ax, jte_ax):
         for container in ax.containers:
-            labels = [f'{bar.get_height():.0f}%' if bar.get_height() != 0 else '' for bar in container]
+            labels = [f'{bar.get_height():.0f}%' if bar.get_height() > 0 else '' for bar in container]
             ax.bar_label(container, labels=labels, label_type='edge', fontsize=10, padding=2)
 
     plt.tight_layout()

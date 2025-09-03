@@ -1,11 +1,11 @@
 ,dayType,tt_bin,pct,dataset
 0,Weekday,< 4 am,0.0,Journey to Work
 1,Weekend,< 4 am,0.0,Journey to Work
-2,Weekday,4-5 am,2.3090586145648313,Journey to Work
-3,Weekend,4-5 am,3.076923076923077,Journey to Work
-4,Weekday,5-7 am,23.682652457075193,Journey to Work
-5,Weekend,5-7 am,15.384615384615385,Journey to Work
-6,Weekday,7-9 am,49.851983422143284,Journey to Work
-7,Weekend,7-9 am,30.76923076923077,Journey to Work
-8,Weekday,> 9 am,24.156305506216697,Journey to Work
-9,Weekend,> 9 am,50.76923076923077,Journey to Work
+2,Weekday,4-5 am,3.534756105591028,Journey to Work
+3,Weekend,4-5 am,3.295877655977179,Journey to Work
+4,Weekday,5-7 am,26.78148241668979,Journey to Work
+5,Weekend,5-7 am,14.979330520980335,Journey to Work
+6,Weekday,7-9 am,46.21601363374398,Journey to Work
+7,Weekend,7-9 am,33.740025787051394,Journey to Work
+8,Weekday,> 9 am,23.46774784397521,Journey to Work
+9,Weekend,> 9 am,47.984766035991086,Journey to Work
