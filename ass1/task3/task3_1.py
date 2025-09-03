@@ -32,10 +32,9 @@ def task3_1():
                                bins=[-1, 0, 5, 10, 30, float("inf")],
                                labels=["0", "1-5", "5-10", "10-30", "30+"])
     
-    # Calculate number of stops and categorize by labels
-    total_stops = len([1 for col in df.columns if col.startswith("destpurp1_desc")])
-    stops_per_row = df[stop_cols].notna().sum(axis=1)
-    df["stops_category"] = pd.cut(stops_per_row, 
+    # Calculate number of (intermediate) stops and categorize by labels
+    intermediary_stops = df[stop_cols].notna().sum(axis=1) - 1
+    df["stops_category"] = pd.cut(intermediary_stops, 
                                   bins=[-1, 0, 1, 2, float("inf")],
                                   labels=["0", "1", "2", "3+"])
     
@@ -50,7 +49,9 @@ def task3_1():
         "Taxi / Rideshare": "Private",
         "Motorcycle": "Private",
         "Walking": "Active",
-        "Bicycle": "Active"
+        "Bicycle": "Active",
+        "Scooter": "Active",
+        "eScooter": "Active"
         }
     df["journey_mode_category"] = df["main_journey_mode"].map(mode_map)
     
@@ -84,7 +85,7 @@ def task3_1():
                  color=[colors[c] for c in tab.columns], legend=False)
         ax.set_title(mode)
         ax.set_xlabel("Cumulative percentage")
-        ax.set_ylabel("Number of stops")
+        ax.set_ylabel("Number of intermediate stops")
     
         # Label section of bars with rough percentage if exceeding a % threshold
         threshold = 7
@@ -100,7 +101,7 @@ def task3_1():
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, title="Wasted Minutes", ncol=5, loc="upper center", bbox_to_anchor=(0.5, 0))
     
-    fig.suptitle("Distribution of Wasted Time in Journey to Work by Main Mode of Transport and Number of Stops", y=1)
+    fig.suptitle("Distribution of Wasted Time in Journey to Work by Main Mode of Transport and Number of Intermediate Stops", y=1)
     fig.tight_layout()
-    plt.savefig("v1_task3_1.png", dpi=500, bbox_inches="tight")
+    plt.savefig("task3_1.png", dpi=500, bbox_inches="tight")
     return
