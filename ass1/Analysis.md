@@ -1,0 +1,51 @@
+# Discussion for COMP20008 Assignment 1
+
+## Task 1 Analytical Questions
+
+1. **To what extent was the use of mean imputation in Task 1.1 appropriate? What other options might have been better?**
+
+2. **What relationship between age and household income is shown in the data? You should reference the heatmap included in Task 1.2 in your response, but you are encouraged to offer other evidence in support of your conclusion.**  
+
+3. **What relationship between household location and household income is shown in the data? You should reference the pie charts included in Task 1.2 in your response, but you are encouraged to offer other evidence in support of your conclusion.**  
+
+
+---
+
+## Task 2 Analytical Questions
+
+1. **Based on your visualisation, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.** 
+
+2. **Based on the plot you created in Task 2.1.A, reflect on one potential bias or limitation in the dataset that might affect your analysis of WFH trends.**
+
+3. **Based on the plot you created in Task 2.2.A, do any particular (sex, emptype) groups behave differently from the general trend? Analyse your plot.**  
+   
+
+---
+
+## Task 3 Analytical Questions
+
+1. **Based on your visualisation in Task 3.1.A, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.**  
+   *Note: To reduce word clutter, “stops” is taken to mean “intermediary stops” in the response below.*
+
+   - The visualization suggests that as the number of intermediate stops in a journey increases, the wasted time – or ‘travel efficiency’ – of a trip decreases. This highlights the cumulative effect of delays/interruptions between stops.  
+     - When the number of stops is 0, all trips uniformly have 0 minutes of wasted time. This is logical as no time can elapse between stops if the 1st stop is the destination. Trips with 1 or more stops contrast in that they exhibit higher variance than those with 0, as more trips distribute across different wasted time categories, and are consequently less efficient.  
+     - Wasted time is most frequent in 3+ stop trips compared to the three previous categories, with more than 65% of private 3+ stop trips wasting over 10 minutes, compared to only ~50% of private 2-stop trips and roughly 20% of private 1-stop trips. This presents a trend which positively correlates number of stops with wasted time.  
+   - Interestingly, across travel modes, private trips tend to waste more time than public trips, while active trips display a different pattern that do not follow either trend.  
+     - Comparing public and private 2-stop trips, over 80% of private journeys waste more than 5 minutes, while only ~45% of public journeys do the same. Despite this, both private and public 2-stop trips have a low proportion of trips with no wasted time (<= 10%).  
+     - Comparing active and private 1-stop trips, private journeys exhibit higher variance as trips distribute across all 5 wasted-time categories, while active journeys distribute only into 3 categories.  
+   - In all, wasted time is most frequent in private transport with 3+ stops, with over 99% of trips showing some wasted time.
+
+2. **Based on your results in Task 3.2.A, identify and describe any patterns or trends in how wasted time varies across different travel distance groups. Consider whether longer trips are more or less likely to be efficient.**  
+
+   - The task 3.2 visualization suggests a clear correlation: as the distance of trips increases, travel efficiency – as measured by ‘wasted time’ – decreases.  
+     - Shorter trips (0–10 km) are the most efficient in the grouped categories, with 83% having 0 minutes of wasted time. Efficiency falls with 10–20 km trips, 70% of which have no wasted time. This falls even more with longer journeys (20–40 km), with just 62% having no wasted time.  
+     - Interestingly, with the longest trips (40+ km), a slight reversal in trend can be seen, with 66% of trips reporting no wasted time, a 4% improvement from the 20–40 km group. We suspect this improvement might be explained by the fact that 40+ km journeys are often undertaken via more direct travel modes like the V-Line train or long-distance buses, which provide less interruption during travel.
+
+---
+
+## Task 4 Analytical Questions
+
+1. **Based on your visualisation in Task 4.1.A, discuss any disparities in commuting burdens between education and work journeys for residents of the different regions. Reflect on how these observed patterns might reflect structural inequalities in urban planning.**  
+
+2. **Based on your results in Task 4.2.A, what differences can you observe in journey start time patterns between work and education travel across weekdays and weekends? What might these patterns suggest about commuter behaviour, and how could they inform transport planning? Justify your analysis with reference to specific patterns, anomalies, or time windows revealed in the data.**  
+   
