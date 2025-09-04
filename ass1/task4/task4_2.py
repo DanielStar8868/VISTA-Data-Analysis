@@ -20,6 +20,8 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
+import matplotlib.colors as mcolors
+import colorsys
 
 sns.set_theme(style="whitegrid", context="talk")
 
@@ -30,6 +32,16 @@ TT_BINS = [-np.inf, 240, 300, 420, 540, np.inf]  # minutes since midnight
 JTW = 'Journey to Work'
 JTE = 'Journey to Education'
 DATASET_LABELS = [JTW, JTE]
+
+
+def darken(color, factor=0.55):
+    """Darkens colour for the labels, factor in (0,1) where lower is darker."""
+    r, g, b, a = mcolors.to_rgba(color)
+    h, l, s = colorsys.rgb_to_hls(r, g, b)
+    l = max(0.0, l * factor)
+    r2, g2, b2 = colorsys.hls_to_rgb(h, l, s)
+    return r2, g2, b2, a
+
 
 def prepare_pct_table(csv_path, dataset_label):
     """
@@ -63,6 +75,7 @@ def prepare_pct_table(csv_path, dataset_label):
     )
     out['dataset'] = dataset_label
     return out
+
 
 def task4_2():
     """
@@ -132,8 +145,22 @@ def task4_2():
     # Add percentage labels to non-zero bars
     for ax in (jtw_ax, jte_ax):
         for container in ax.containers:
-            labels = [f'{bar.get_height():.0f}%' if bar.get_height() > 0 else '' for bar in container]
-            ax.bar_label(container, labels=labels, label_type='edge', fontsize=10, padding=2)
+            labels = []
+            label_colors = []
+            for rect in container:
+                h = rect.get_height()
+                labels.append(f"{h:.0f}%" if h > 0 else "")
+                label_colors.append(darken(rect.get_facecolor()))
+            texts = ax.bar_label(
+                container,
+                labels=labels,
+                label_type='edge',
+                backgroundcolor='white',
+                fontsize=10,
+                padding=2
+            )
+            for txt, c in zip(texts, label_colors):
+                txt.set_color(c)
 
     plt.tight_layout()
     g.figure.savefig('task4_2.png', dpi=800, bbox_inches='tight', pad_inches=0.2)
