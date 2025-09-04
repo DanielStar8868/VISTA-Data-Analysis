@@ -163,5 +163,5 @@ def task4_2():
                 txt.set_color(c)
 
     plt.tight_layout()
-    g.figure.savefig('task4_2.png', dpi=800, bbox_inches='tight', pad_inches=0.2)
+    g.figure.savefig('task4_2.png', dpi=600, bbox_inches='tight', pad_inches=0.2)
     plt.close(g.figure)
