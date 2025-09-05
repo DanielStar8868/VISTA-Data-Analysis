@@ -1,3 +1,9 @@
+---
+title: "Discussion for COMP20008 Assignment 1"
+author: "W09G2"
+geometry: margin=2cm
+---
+
 # Discussion for COMP20008 Assignment 1
 
 ## Task 1 Analytical Questions
@@ -21,6 +27,8 @@
 
 
 ---
+
+\newpage
 
 ## Task 2 Analytical Questions
 
@@ -61,6 +69,8 @@ Female groups all have their highest average trips in the occasional work from h
 
 ---
 
+\newpage
+
 ## Task 3 Analytical Questions
 
 1. **Based on your visualisation in Task 3.1.A, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.**  
@@ -83,6 +93,8 @@ Female groups all have their highest average trips in the occasional work from h
      - One reason that efficiency decreases with increased travel distance can be attributed to the mere reality that as the duration of a journey increases, there are more opportunities for uncertainties (traffic, disruptions, delays) to arise and affect travel time. Additionally, longer trips are more likely to involve several intermediary stops/interchanges, contributing to further wasted time during time between transfers. The opposite holds true for shorter journeys, which are thereby more efficient. 
 
 ---
+
+\newpage
 
 ## Task 4 Analytical Questions
 
