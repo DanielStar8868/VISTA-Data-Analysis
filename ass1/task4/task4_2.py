@@ -157,7 +157,7 @@ def task4_2():
                 label_type='edge',
                 backgroundcolor='white',
                 fontsize=10,
-                padding=2
+                padding=2.5
             )
             for txt, c in zip(texts, label_colors):
                 txt.set_color(c)

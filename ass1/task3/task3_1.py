@@ -17,7 +17,7 @@ import pandas as pd
 import matplotlib.pyplot as plt  
 
 def task3_1():
-    df = pd.read_csv("/course/journey_to_work.csv")
+    df = pd.read_csv("journey_to_work_vista_2023_2024.csv")
     
     # Grab columns needed for analysis
     columns_needed = ["main_journey_mode",

@@ -12,7 +12,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 def task3_2():
-    df = pd.read_csv("/course/journey_to_work.csv")
+    df = pd.read_csv("journey_to_work_vista_2023_2024.csv")
 
     # Categorize journey distances
     df["distance_category"] = pd.cut(df["journey_distance"],
