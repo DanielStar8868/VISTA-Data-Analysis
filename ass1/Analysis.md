@@ -27,19 +27,21 @@
 1. **Based on your visualisation in Task 3.1.A, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.**  
    *Note: To reduce word clutter, “stops” is taken to mean “intermediary stops” in the response below.*
 
-   - The visualization suggests that as the number of intermediate stops in a journey increases, the wasted time – or ‘travel efficiency’ – of a trip decreases. This highlights the cumulative effect of delays/interruptions between stops.  
+   - The visualization suggests that as the number of intermediate stops in a journey increases, the wasted time – or ‘travel efficiency’ – of a trip decreases. This highlights the cumulative effect of delays/interruptions between stops for different records of journeys to work.  
      - When the number of stops is 0, all trips uniformly have 0 minutes of wasted time. This is logical as no time can elapse between stops if the 1st stop is the destination. Trips with 1 or more stops contrast in that they exhibit higher variance than those with 0, as more trips distribute across different wasted time categories, and are consequently less efficient.  
      - Wasted time is most frequent in 3+ stop trips compared to the three previous categories, with more than 65% of private 3+ stop trips wasting over 10 minutes, compared to only ~50% of private 2-stop trips and roughly 20% of private 1-stop trips. This presents a trend which positively correlates number of stops with wasted time.  
    - Interestingly, across travel modes, private trips tend to waste more time than public trips, while active trips display a different pattern that do not follow either trend.  
      - Comparing public and private 2-stop trips, over 80% of private journeys waste more than 5 minutes, while only ~45% of public journeys do the same. Despite this, both private and public 2-stop trips have a low proportion of trips with no wasted time (<= 10%).  
-     - Comparing active and private 1-stop trips, private journeys exhibit higher variance as trips distribute across all 5 wasted-time categories, while active journeys distribute only into 3 categories.  
+     - Comparing active and private 1-stop trips, private journeys exhibit higher variance as trips distribute across all 5 wasted-time categories, while active journeys distribute only into 3 categories. 
    - In all, wasted time is most frequent in private transport with 3+ stops, with over 99% of trips showing some wasted time.
+   - Across modes of transport, some interesting details can be observed. For example, no journeys that are classified as public have only 1 stop, reflecting the fact that taking public transport to work generally involves more than 1 interchange. Meanwhile, active journeys never take more than 1 intermediary stop, this being consistent with walking and cycling trips being more direct.
 
 2. **Based on your results in Task 3.2.A, identify and describe any patterns or trends in how wasted time varies across different travel distance groups. Consider whether longer trips are more or less likely to be efficient.**  
 
-   - The task 3.2 visualization suggests a clear correlation: as the distance of trips increases, travel efficiency – as measured by ‘wasted time’ – decreases.  
-     - Shorter trips (0–10 km) are the most efficient in the grouped categories, with 83% having 0 minutes of wasted time. Efficiency falls with 10–20 km trips, 70% of which have no wasted time. This falls even more with longer journeys (20–40 km), with just 62% having no wasted time.  
+   - The task 3.2 visualization suggests a clear correlation: as the distance of journey to work trips increases, travel efficiency – as measured by ‘wasted time’ – decreases.  
+     - Shorter journey to work trips (0–10 km) are the most efficient in the grouped categories, with 83% having 0 minutes of wasted time. Efficiency falls with 10–20 km trips, 70% of which have no wasted time. This falls even more with longer journeys (20–40 km), with just 62% having no wasted time.  
      - Interestingly, with the longest trips (40+ km), a slight reversal in trend can be seen, with 66% of trips reporting no wasted time, a 4% improvement from the 20–40 km group. We suspect this improvement might be explained by the fact that 40+ km journeys are often undertaken via more direct travel modes like the V-Line train or long-distance buses, which provide less interruption during travel.
+     - One reason that efficiency decreases with increased travel distance can be attributed to the mere reality that as the duration of a journey increases, there are more opportunities for uncertainties (traffic, disruptions, delays) to arise and affect travel time. Additionally, longer trips are more likely to involve several intermediary stops/interchanges, contributing to further wasted time during time between transfers. The opposite holds true for shorter journeys, which are thereby more efficient. 
 
 ---
 
