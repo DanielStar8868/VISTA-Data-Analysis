@@ -11,6 +11,7 @@ def task1_2():
     df['hhinc_group_rounded'] = df['hhinc_group'].round(2)
     #heat map
     heatmap_data = pd.crosstab(df['hhinc_group_rounded'], df['aveagegroup_5'])
+    heatmap_data.index = '$' + heatmap_data.index.astype(str)
     plt.figure(figsize=(12, 8))
     hm = sns.heatmap(heatmap_data, annot=True, fmt="d", linewidths=.5)
 
@@ -18,7 +19,7 @@ def task1_2():
     cbar.set_label('Count(People)', fontsize = 12)
 
     plt.title('Relationship between Average Age Group and Household Income', fontsize=16)
-    plt.ylabel('Household Income Group')
+    plt.ylabel('Household Income Group(AUD)')
     plt.xlabel('Average Age Group')
 
     plt.tight_layout()
@@ -32,11 +33,14 @@ def task1_2():
     C_income = C_df['hhinc_group_rounded'].value_counts()
     S_income = S_df['hhinc_group_rounded'].value_counts()
 
+    C_lables = [f'${x:,.2f}' for x in C_income.index]
+    S_lables = [f'${x:,.2f}' for x in S_income.index]
+
     fig, axes = plt.subplots(1, 2, figsize=(26, 13))
-    axes[0].pie(C_income, labels=C_income.index, autopct='%1.1f%%', startangle=90)
+    axes[0].pie(C_income, labels=C_lables, autopct='%1.1f%%', startangle=90)
     axes[0].set_title('Income Distribution in Cities')
 
-    axes[1].pie(S_income, labels=S_income.index, autopct='%1.1f%%', startangle=90)
+    axes[1].pie(S_income, labels=S_lables, autopct='%1.1f%%', startangle=90)
     axes[1].set_title('Income Distribution in Shires')
 
     plt.tight_layout()
