@@ -2,6 +2,9 @@ from task1_1 import task1_1
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import locale
+
+locale.setlocale( locale.LC_ALL, '' )
 
 def task1_2():
     #read task1.1
@@ -37,10 +40,10 @@ def task1_2():
     S_lables = [f'${x:,.2f}' for x in S_income.index]
 
     fig, axes = plt.subplots(1, 2, figsize=(26, 13))
-    axes[0].pie(C_income, labels=C_lables, autopct='%1.1f%%', startangle=90)
+    axes[0].pie(C_income, labels=C_lables, autopct='%1.1f%%')
     axes[0].set_title('Income Distribution in Cities')
 
-    axes[1].pie(S_income, labels=S_lables, autopct='%1.1f%%', startangle=90)
+    axes[1].pie(S_income, labels=S_lables, autopct='%1.1f%%')
     axes[1].set_title('Income Distribution in Shires')
 
     plt.tight_layout()
