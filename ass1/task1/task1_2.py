@@ -7,10 +7,15 @@ def task1_2():
     #read task1.1
     df = pd.read_csv("task1.csv")
 
+    #round decimal
+    df['hhinc_group_rounded'] = df['hhinc_group'].round(2)
     #heat map
-    heatmap_data = pd.crosstab(df['aveagegroup_5'], df['hhinc_group'])
+    heatmap_data = pd.crosstab(df['hhinc_group_rounded'], df['aveagegroup_5'])
     plt.figure(figsize=(12, 8))
-    sns.heatmap(heatmap_data, annot=True, fmt="d", linewidths=.5)
+    hm = sns.heatmap(heatmap_data, annot=True, fmt="d", linewidths=.5)
+
+    cbar = hm.collections[0].colorbar
+    cbar.set_label('Count(People)', fontsize = 12)
 
     plt.title('Relationship between Average Age Group and Household Income', fontsize=16)
     plt.xlabel('Household Income Group')
@@ -24,8 +29,8 @@ def task1_2():
     C_df = df[df['homelga'].str.contains('(C)', na=False)]
     S_df = df[df['homelga'].str.contains('(S)', na=False)]
 
-    C_income = C_df['hhinc_group'].value_counts()
-    S_income = S_df['hhinc_group'].value_counts()
+    C_income = C_df['hhinc_group_rounded'].value_counts()
+    S_income = S_df['hhinc_group_rounded'].value_counts()
 
     fig, axes = plt.subplots(1, 2, figsize=(26, 13))
     axes[0].pie(C_income, labels=C_income.index, autopct='%1.1f%%', startangle=90)
