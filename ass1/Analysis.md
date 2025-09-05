@@ -45,12 +45,16 @@ Overall, the potential uneven sampling reduces analytical certainty, as trends b
    - Indeed, the sample size and under-representation of certain demographics highlights the need for a larger dataset to reduce the effect of outliers and improve reliability.
 
 3. **Based on the plot you created in Task 2.2.A, do any particular (sex, emptype) groups behave differently from the general trend? Analyse your plot.**  
+
 From the 2.2 visualisation, it becomes apparent that females who are self-employed or working in a family business have lower work from home frequencies, particularly in the ‘Never’ and ‘Occasional’ category.
    - Aside from the sampling frequency, such a variation may be due to the difference in industries and general responsibilities.
+
 Male paid employees who always work from home also have the highest average trips among the four ‘work from home’ categories which is unlike any other group, where average trips are usually the lowest among those who always work from home.
    - Working from home may cause male paid employees to leave the home more often for leisure and necessities.
+
 Male employers have a decreasing trend in average trips as work from home frequency decreases, which is unlike other male groups that show a slight increasing trend as work from home frequency increases.
    - This trend may be caused by the difference in occupational responsibilities.
+
 Female groups all have their highest average trips in the occasional work from home category which is unlike male groups that exhibit clear increasing or decreasing trends.
    - Females occasionally working from home may have more reasons to make trips, between more social groups from work and more time for additional activities.
 
