@@ -24,12 +24,31 @@
 
 ## Task 2 Analytical Questions
 
-1. **Based on your visualisation, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.** 
+1. **Based on your visualisation, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.**
+   •	From the 2.1 visualisation,  the clearest correlation existed between work from home frequency and employment type, which is logical as employers and self-employed workers would expectedly have greater autonomy in determining remote work while employees would have expectations to be on the job site.
+o	In particular, paid employees, the largest demographic of this dataset, have the lowest work from home rates consistent with inflexible office and manual work requirements.
+o	Employers and the self-employed typically have managerial or strategic duties that do not demand onsite presence.
+•	The 2.1 Visualisation suggests minimal variation in work from home frequencies between genders; however, a greater proportion of males are employers and self-employed.
+o	It is also noteworthy that self-employed males have a lower work from home frequency than self-employed females due to manual trade fields being primarily male dominated (https://www.wgea.gov.au/publications/gender-segregation-in-australias-workforce#gender-seg-occupation).
+•	Work in family business, despite having few respondents, has low rates of work from home which correlates with most small businesses (98% of family businesses considered ‘small’, https://www.asbfeo.gov.au/small-business-data-portal/number-small-businesses-australia) being in manual service industries (https://www.asbfeo.gov.au/msme-small-business-facts) or unable to hire employees, thereby reducing the possibility of working from home.
 
 2. **Based on the plot you created in Task 2.1.A, reflect on one potential bias or limitation in the dataset that might affect your analysis of WFH trends.**
+   •	The dataset potentially suffers from sampling bias between employment types and genders.
+o	This is prevalent with the employment types: ‘Employer’, ‘Self-Employed’, ‘Work in Family Business’ and ‘Unpaid Work in Family Business’, which has no respondents whatsoever.
+o	The greater proportion of male respondents with the ‘Employer’ and ‘Self-Employed’ employment types may also be an anomaly arising from this issue.
+•	Overall, the potential uneven sampling reduces analytical certainty, as trends between work from home frequency, employment type and gender may differ from the true population. This means some of patterns we see may be sampling anomalies rather than genuine population trends.
+o	Indeed, the sample size and under-representation of certain demographics highlights the need for a larger dataset to reduce the effect of outliers and improve reliability.
 
 3. **Based on the plot you created in Task 2.2.A, do any particular (sex, emptype) groups behave differently from the general trend? Analyse your plot.**  
-   
+   •	From the 2.2 visualisation, it becomes apparent that females who are self-employed or working in a family business have lower work from home frequencies, particularly in the ‘Never’ and ‘Occasional’ category.
+o	Aside from the sampling frequency, such a variation may be due to the difference in industries and general responsibilities.
+•	Male paid employees who always work from home also have the highest average trips among the four ‘work from home’ categories which is unlike any other group, where average trips are usually the lowest among those who always work from home.
+o	Working from home may cause male paid employees to leave the home more often for leisure and necessities.
+•	Male employers have a decreasing trend in average trips as work from home frequency decreases, which is unlike other male groups that show a slight increasing trend as work from home frequency increases.
+o	This trend may be caused by the difference in occupational responsibilities.
+•	Female groups all have their highest average trips in the occasional work from home category which is unlike male groups that exhibit clear increasing or decreasing trends.
+o	Females occasionally working from home may have more reasons to make trips, between more social groups from work and more time for additional activities.
+
 
 ---
 
