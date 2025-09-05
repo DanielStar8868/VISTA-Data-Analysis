@@ -18,8 +18,8 @@ def task1_2():
     cbar.set_label('Count(People)', fontsize = 12)
 
     plt.title('Relationship between Average Age Group and Household Income', fontsize=16)
-    plt.xlabel('Household Income Group')
-    plt.ylabel('Average Age Group')
+    plt.ylabel('Household Income Group')
+    plt.xlabel('Average Age Group')
 
     plt.tight_layout()
     plt.savefig('task1_heatmap.png')
