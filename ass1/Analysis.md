@@ -25,12 +25,18 @@
 ## Task 2 Analytical Questions
 
 1. **Based on your visualisation, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.**
-   •	From the 2.1 visualisation,  the clearest correlation existed between work from home frequency and employment type, which is logical as employers and self-employed workers would expectedly have greater autonomy in determining remote work while employees would have expectations to be on the job site.
-o	In particular, paid employees, the largest demographic of this dataset, have the lowest work from home rates consistent with inflexible office and manual work requirements.
-o	Employers and the self-employed typically have managerial or strategic duties that do not demand onsite presence.
-•	The 2.1 Visualisation suggests minimal variation in work from home frequencies between genders; however, a greater proportion of males are employers and self-employed.
-o	It is also noteworthy that self-employed males have a lower work from home frequency than self-employed females due to manual trade fields being primarily male dominated (https://www.wgea.gov.au/publications/gender-segregation-in-australias-workforce#gender-seg-occupation).
-•	Work in family business, despite having few respondents, has low rates of work from home which correlates with most small businesses (98% of family businesses considered ‘small’, https://www.asbfeo.gov.au/small-business-data-portal/number-small-businesses-australia) being in manual service industries (https://www.asbfeo.gov.au/msme-small-business-facts) or unable to hire employees, thereby reducing the possibility of working from home.
+
+From the 2.1 visualisation,  the clearest correlation existed between work from home frequency and employment type, which is logical as employers and self-employed workers would expectedly have greater autonomy in determining remote work while employees would have expectations to be on the job site.
+
+In particular, paid employees, the largest demographic of this dataset, have the lowest work from home rates consistent with inflexible office and manual work requirements.
+
+Employers and the self-employed typically have managerial or strategic duties that do not demand onsite presence.
+
+The 2.1 Visualisation suggests minimal variation in work from home frequencies between genders; however, a greater proportion of males are employers and self-employed.
+
+It is also noteworthy that self-employed males have a lower work from home frequency than self-employed females due to manual trade fields being primarily male dominated (https://www.wgea.gov.au/publications/gender-segregation-in-australias-workforce#gender-seg-occupation).
+
+Work in family business, despite having few respondents, has low rates of work from home which correlates with most small businesses (98% of family businesses considered ‘small’, https://www.asbfeo.gov.au/small-business-data-portal/number-small-businesses-australia) being in manual service industries (https://www.asbfeo.gov.au/msme-small-business-facts) or unable to hire employees, thereby reducing the possibility of working from home.
 
 2. **Based on the plot you created in Task 2.1.A, reflect on one potential bias or limitation in the dataset that might affect your analysis of WFH trends.**
    •	The dataset potentially suffers from sampling bias between employment types and genders.
