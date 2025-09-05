@@ -145,7 +145,7 @@ def plot_100_stacked(pct_df, title, filename):
     )
 
     plt.tight_layout()
-    plt.savefig(filename, dpi=800)
+    plt.savefig(filename, dpi=600)
     plt.close()
 
 
