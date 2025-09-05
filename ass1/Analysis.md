@@ -4,9 +4,20 @@
 
 1. **To what extent was the use of mean imputation in Task 1.1 appropriate? What other options might have been better?**
 
+   - Mean imputation is a simple and quick way to deal with missing values. Its main advantage is that it can maintain the size of the dataset, allowing you to conduct subsequent analysis without discarding rows that contain missing data. This is particularly useful when the dataset is relatively small or the missing values are randomly distributed. However, its applicability is limited. If there are many missing values, filling them with the mean may distort the true distribution of the data and artificially reduce the variance of the data, making the results of any statistical analysis appear more "reliable" than they actually are.
+
+   Some better choice include but not limited:
+   1. Median imputation: A more steady way to deal with missing values. It will not be affected by outliers much.
+   2. Mode imputation: It is suitable for categorical data.
+
 2. **What relationship between age and household income is shown in the data? You should reference the heatmap included in Task 1.2 in your response, but you are encouraged to offer other evidence in support of your conclusion.**  
 
+   - According to the heat map generated in Task 1.2, the data reveals a non-linear relationship between age and family income. That is, income initially increases with age, reaches a peak, and then decreases in the retirement age group. According to the heat map generated in Task 1.2, the data reveals a non-linear relationship between age and family income. That is, income initially increases with age, reaches a peak, and then decreases in the retirement age group. The darkest colors in the heat map are concentrated in the 20-50 age group, indicating that family income reaches its highest level during middle age. In contrast, in the younger (10-20 group) and older (50 years old and above) age groups, family income is generally lower, reflecting the early stages of career and life after retirement.
+
 3. **What relationship between household location and household income is shown in the data? You should reference the pie charts included in Task 1.2 in your response, but you are encouraged to offer other evidence in support of your conclusion.**  
+
+   - According to the pie charts generated in Task 1.2, the relationship between family location (city and county) and family income is highly similar. The sector distributions of the two pie charts are almost identical, and the proportion of the main income group is very close in both cities and counties. For example, the highest income group (142,999.5 dollars) occupies the largest share in both the city and county pie charts (with 12.7% and 13.1% respectively), indicating that this group is the main income group in both cities and counties.
+   This similarity may suggest that in the area surveyed, the level of family income is more influenced by other factors such as job type, family size, or educational level, rather than residing in a city or county. Although there are some minor differences, overall, the impact of family location on the income distribution seems insignificant.
 
 
 ---
