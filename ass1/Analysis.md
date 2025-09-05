@@ -26,7 +26,7 @@
 
 1. **Based on your visualisation, compare and contrast how different travel modes and the number of stops are associated with wasted time. Consider both frequency and variability in your comparison.**
 
-From the 2.1 visualisation,  the clearest correlation existed between work from home frequency and employment type, which is logical as employers and self-employed workers would expectedly have greater autonomy in determining remote work while employees would have expectations to be on the job site.
+* From the 2.1 visualisation,  the clearest correlation existed between work from home frequency and employment type, which is logical as employers and self-employed workers would expectedly have greater autonomy in determining remote work while employees would have expectations to be on the job site.
 
 In particular, paid employees, the largest demographic of this dataset, have the lowest work from home rates consistent with inflexible office and manual work requirements.
 
