@@ -37,7 +37,7 @@ def task3_2():
     df_percent = df_percent.reindex_like(df)
     out = pd.concat({'freq': df, 'percent': df_percent.round(2)}, axis=1)
 
-    # Saves multivalued-columned DataFrame in record format for easy re-loading
+    # Saves multivalued-columned DataFrame in index-oriented format for easy re-loading
     out.to_json("task3_2.json", orient="index")
 
 
