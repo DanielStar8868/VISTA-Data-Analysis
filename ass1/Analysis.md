@@ -40,6 +40,7 @@ Work in family business, despite having few respondents, has low rates of work f
 The dataset potentially suffers from sampling bias between employment types and genders.
    - This is prevalent with the employment types: ‘Employer’, ‘Self-Employed’, ‘Work in Family Business’ and ‘Unpaid Work in Family Business’, which has no respondents whatsoever.
    - The greater proportion of male respondents with the ‘Employer’ and ‘Self-Employed’ employment types may also be an anomaly arising from this issue.
+
 Overall, the potential uneven sampling reduces analytical certainty, as trends between work from home frequency, employment type and gender may differ from the true population. This means some of patterns we see may be sampling anomalies rather than genuine population trends.
    - Indeed, the sample size and under-representation of certain demographics highlights the need for a larger dataset to reduce the effect of outliers and improve reliability.
 
