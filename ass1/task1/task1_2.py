@@ -14,6 +14,7 @@ def task1_2():
     df['hhinc_group_rounded'] = df['hhinc_group'].round(2)
     #heat map
     heatmap_data = pd.crosstab(df['hhinc_group_rounded'], df['aveagegroup_5'])
+    heatmap_data = heatmap_data.sort_index(ascending=False)
     heatmap_data.index = '$' + heatmap_data.index.astype(str)
     plt.figure(figsize=(12, 8))
     hm = sns.heatmap(heatmap_data, annot=True, fmt="d", linewidths=.5)
