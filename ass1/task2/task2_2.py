@@ -32,7 +32,7 @@ def task2_2():
     across sex and employment type, with average values annotated above each bar.
     """
 
-    person_file = "/course/person.csv"
+    person_file = "person_vista_2023_2024.csv"
     df = pd.read_csv(person_file, dtype=str)
 
     def norm(series):
@@ -88,7 +88,7 @@ def task2_2():
 
     df = df.dropna(subset=["sex", "emptype", "WFH_category"])
 
-    trips_file = "/course/trips.csv"
+    trips_file = "trips_vista_2023_2024.csv"
     trips_df = pd.read_csv(trips_file, dtype=str)
 
     trip_counts = trips_df.groupby("persid").size().reset_index(name="total_trips")

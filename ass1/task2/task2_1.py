@@ -28,7 +28,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 def task2_1():
-    df = pd.read_csv("/course/person.csv", dtype=str)
+    df = pd.read_csv("person_vista_2023_2024.csv", dtype=str)
 
     def norm(series):
         return (
