@@ -24,10 +24,8 @@ linkmode_cat,categorical
 trippurp,categorical
 time_of_day,categorical
 is_peak,categorical
-is_weekend,categorical
 distance_bin,categorical
 duration_bin,categorical
-is_cbd,categorical
 age_category,categorical
 employment_category,categorical
 vehicle_category,categorical
